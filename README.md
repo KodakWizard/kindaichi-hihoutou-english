@@ -1,66 +1,53 @@
 <h1 align="center">Kindaichi: Hihou-tou</h1>
 <p align="center">An English fan translation for PlayStation</p>
 
-**[Download 1.0](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.0/Kindaichi_Hihoutou_English_v1.0-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
+**[Download 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
 
-I've been working on an English translation of *Kindaichi Shounen no Jikenbo — Hihou-tou Arata naru Sangeki* so more people can enjoy this PlayStation detective game.
+Explore Hihou Island, investigate its murders and piece together the mystery in English.
 
-The story and dialogue choices are translated, along with the maps, case notes, evidence documents and save/load screens. I've tried to keep the clues clear and make the English graphics feel at home in the game.
+The story and choices are translated, along with maps, case notes, evidence documents and save/load screens. Movies have English subtitles and keep their original Japanese voices.
 
-**Version 1.0 is here**, now with reviewed English movie subtitles. Enjoy the mystery, and let me know how you get on.
+**1.1 is here**, with the latest story revision, corrected DAI1 subtitles and fixes for menus, map labels and quotation spacing. [Read what's new](RELEASE_NOTES.md).
 
 ## What's translated?
 
 | Part of the game | Progress |
 | --- | --- |
-| Story dialogue | **100%** of identified passages — 6,858 in English |
-| Dialogue choices | **100%** of identified choices — 790 in English |
+| Identified story dialogue | **100%** — 6,858 passages |
+| Identified dialogue choices | **100%** — 790 choices |
 | Maps and character introductions | Translated |
 | Case notes | All three days translated and revised |
 | Evidence documents | Licence, marriage forms, Written Pledge and timetable translated |
-| Torii verses | English added alongside the original Japanese and cipher symbols |
-| Save and load screens | English labels with matching lettering |
-| Movie speech | 237 reviewed English subtitle cues across 14 movies; Japanese voices retained |
+| Torii verses | English alongside the original Japanese and cipher symbols |
+| Save and load screens | English labels |
+| Movie speech | 238 reviewed subtitle cues across 14 movies |
 
-The percentages refer to the dialogue and choices found in the script audit. Playthrough testing is still in progress.
+These percentages cover the dialogue and choices identified in the script audit. Playthrough testing is still in progress. Title artwork, credits and writing within movies remain original by choice.
 
 ## Getting started
 
-You'll need your own copy of the Japanese game, **SLPS-00601**, in BIN/CUE format.
+You'll need your own Japanese game, **SLPS-00601**, in BIN/CUE format.
 
-1. Download the [1.0 patch ZIP](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.0/Kindaichi_Hihoutou_English_v1.0-Patch.zip) and extract it.
-2. Apply the BPS patch to your original BIN using [Floating IPS](https://github.com/Sir-Walrus/Flips/releases).
+1. Download and extract the [1.1 patch ZIP](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip).
+2. Apply the BPS to your clean original BIN using [Floating IPS](https://github.com/Sir-Walrus/Flips/releases).
 3. Keep the patched BIN beside the included CUE, then open the CUE to play.
 
-The ZIP includes step-by-step instructions and the matching CUE. See the [installation guide](PATCHING_GUIDE.md) if you need a hand.
+The ZIP includes instructions and checksums. The patch includes subtitled movies. No Workbench or Python needed.
 
 ## Help make it better
 
-Feedback from people playing the game helps me keep improving the translation. Please let me know if you find:
-
-- A line that sounds awkward or is hard to follow.
-- Text that gets cut off, or a graphic that's difficult to read.
-- A choice or clue that doesn't seem to work as it should.
-- A crash, hang or anything that stops you progressing.
-
-[Open an issue here](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues). A screenshot and a quick note about where you were in the game would be really helpful. Please mention **1.0** so I know which version you're using.
+Found an awkward line, unreadable graphic, broken choice or crash? [Open an issue](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues) with a screenshot and where you were in the game. Please mention **1.1**.
 
 If you reach an ending, I'd love to hear that too!
 
-## A note on the original artwork
+**[STATIC]** File, script and patch-application checks passed. The latest changes await player testing; complete routes, endings and original PlayStation hardware still need checking.
 
-The title artwork, credits and writing within movies are kept original. Movie speech has English subtitles.
+## Working on the translation
 
-The current build has passed manual gameplay checks and file verification. Feedback on complete routes, endings and original PlayStation hardware is still welcome.
-
-## Want to work on the translation?
-
-The separate [Windows Workbench 1.0](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.0/Kindaichi-English-Workbench-v1.0.zip) matches this release. Use it to read and edit scenes, change graphics and build your own revisions while keeping the reviewed movie subtitles. On first launch, browse to your original BIN/CUE to set it up. The [reviewed English subtitle files](subtitles/) are also included.
-
-If you just want to play, the game patch above is all you need.
+The Workbench update for 1.1 will follow separately. The game patch is ready to use on its own. Source tools and [reviewed English subtitles](subtitles/) are available here.
 
 ## Credits
 
-I've used PLaMo and ChatGPT to help with translation drafts, tools and troubleshooting, alongside proofreading, artwork review and manual gameplay testing.
+Made with help from PLaMo and ChatGPT for translation drafts, tools and troubleshooting, alongside proofreading, artwork review and manual gameplay testing.
 
-This is an unofficial fan translation. The original game and its assets belong to their respective owners. You'll need your own game; no game image, emulator or BIOS is included. The project tools are available under the [MIT licence](LICENSE).
+This is an unofficial fan translation. The game and its assets belong to their respective owners. You'll need your own game; no game image, emulator or BIOS is included. Original project tools are available under the [MIT licence](LICENSE).

@@ -76,7 +76,7 @@ BREAK = '\n'           # explicit translator hard break inside source text
 SPACE_CODE = 0x8140    # the game's word space: blank cell, 16 px, 2 bytes, 0 ink
 BRK_CODE = 0x8175      # the game's own opening corner bracket 「 (one claimed byte from asciiG4)
 BRK_GLYPH = '「'       # U+300C -- the character MARK_CHARS maps onto the 'brk' marker
-CLOSE_MARKS = ''.join(['.', ',', '!', '?', "'", ')', ']', ':', ';', '"', '…', '」', '~', '’'])
+CLOSE_MARKS = ''.join(['.', ',', '!', '?', "'", ')', ']', '}', ':', ';', '"', '…', '」', '~', '’', '”'])
 OPEN_MARKS = ''.join(['(', '[', '{', '"', "'", '「', '“', '‘'])
 WS = (0x20, 0x09, 0x0D, 0x0A)          # exactly what the token scanner 0x8003E2EC accepts
 CMD_START = (0x23, 0x24, 0x25, 0x5C)   # '# $ % \\ hand off to the command parser
@@ -169,11 +169,32 @@ def sp():
     return dict(t='pair', code=SPACE_CODE, L=None, R=None, src=' ')
 
 
+def opening_pause_at(text, index):
+    """A hesitation attached to its next word, as in '...Nah', not a final stop."""
+    if index and not text[index - 1].isspace():
+        return False
+    end = index
+    while end < len(text) and text[end] in '.…':
+        end += 1
+    return (end < len(text) and text[end].isalnum()
+            and (end - index >= 2 or text[index:index + 1] == '…'))
+
+
+def page_start_allowed(text, index):
+    """Keep closing marks back; allow opening marks and prefixed hesitations."""
+    ch = text[index]
+    if ch not in CLOSE_MARKS:
+        return True
+    if ch in ("'", '"', '‘', '’') and index + 1 < len(text):
+        return not text[index + 1].isspace()
+    return opening_pause_at(text, index)
+
+
 def encode(text, M):
     """Source text -> token list.  token = dict(t='raw'|'pair'|'brk', b=raw, code=SJIS,
     L=, R=, src=).  Raises ValueError on anything the shipped renderer cannot draw."""
     toks = []
-    for ch in text:
+    for source_index, ch in enumerate(text):
         if ch == BREAK:
             toks.append(dict(t='brk'))
             continue
@@ -205,7 +226,8 @@ def encode(text, M):
                     raise ValueError('raw %r is a MARKER byte in this renderer (it draws SJIS '
                                      '%04X); write the intended character instead'
                                      % (ch, m['code']))
-                toks.append(dict(t='raw', b=b[0], code=m['code'], L=m['L'], R=m['R'], src=ch))
+                toks.append(dict(t='raw', b=b[0], code=m['code'], L=m['L'], R=m['R'], src=ch,
+                                 opening_pause=opening_pause_at(text, source_index) if ch == '.' else False))
                 continue
             alt = M.mark.get(ch)
             if alt is None:
@@ -221,7 +243,8 @@ def encode(text, M):
         p = M.pair(code)
         if p is None or not p['ink']:
             raise ValueError('%r -> SJIS %04X has no class row or no measured ink' % (ch, code))
-        toks.append(dict(t='pair', code=code, L=p['L'], R=p['R'], src=ch))
+        toks.append(dict(t='pair', code=code, L=p['L'], R=p['R'], src=ch,
+                         opening_pause=opening_pause_at(text, source_index) if ch == '…' else False))
     # Pair glyphs leave PREVH unchanged. Add invisible, non-breaking blanks
     # only when measured ink would otherwise touch the following compact glyph.
     spaced = []
@@ -229,6 +252,14 @@ def encode(text, M):
     compact_punctuation = MARK['colon'] is not None or MARK['hyphen'] is not None
     for index, tk in enumerate(toks):
         following = toks[index + 1].get('src', '') if index + 1 < len(toks) else ''
+        before = toks[index - 1].get('src', '') if index else ''
+        opening_quote = (tk.get('src') in ("'", '\u2018', '\u2019') and following
+                         and not following.isspace()
+                         and (not before or before.isspace() or before in '([{\u2014'))
+        if opening_quote:
+            # Opening quotation belongs to the following word. Otherwise units_of
+            # glues it backwards and inserts a visible word space after the quote.
+            tk['opening_literal_quote'] = True
         if tk.get('src') == "'" and following and '\u3400' <= following <= '\u9fff':
             if MARK['open'] is not None:
                 opening = M.raw(MARK['open'])
@@ -318,7 +349,7 @@ def units_of(toks):
                 lead, cur = [], []
                 hard.append(False)
             continue
-        if (tk.get('src') in CLOSE_MARKS and not tk.get('opening_literal_quote')
+        if (tk.get('src') in CLOSE_MARKS and not tk.get('opening_literal_quote') and not tk.get('opening_pause')
                 and not cur and units and not lead):
             units[-1].append(tk)                    # glue back: never stranded at a line start
             continue
@@ -430,6 +461,12 @@ def pack(text, M, max_lines=MAX_LINES, right=RIGHT_LIMIT, *, english_layout=Fals
                tokens=[len(l) for l in lines],
                wrap_idx=[1 if (len(l) > WRAP_IDX and l[WRAP_IDX]['t'] != 'raw') else 0
                          for l in lines])
+    # Synthetic English inset/joining blanks also consume renderer records.
+    # Geometry alone can accept a three-line page with91records, exceeding
+    # our90record buffer guard. Reject here so paginate tries a shorter prefix.
+    records=sum(len(line) for line in lines)
+    if records>MAX_RECORDS:
+        raise ValueError('Page needs %d glyph records; safe limit is %d' % (records,MAX_RECORDS))
     return lines, rep
 
 
@@ -623,20 +660,30 @@ def paginate(text, M, max_lines=MAX_LINES, right=RIGHT_LIMIT, max_pages=99, *,
         text = english_dialogue(text)
     encode(text, M)                                     # validate the whole passage first
     cand = [i + 1 for i, ch in enumerate(text)
-            if ch in (' ', BREAK) and i + 1 < len(text) and text[i + 1] not in CLOSE_MARKS]
+            if ch in (' ', BREAK) and i + 1 < len(text)
+            and page_start_allowed(text, i + 1)]
     pages, start = [], 0
     while start < len(text):
         rest = text[start:]
         best = None
+        record_overflow = False
         try:                                            # the whole remainder as one page
             best = (len(text),) + pack(rest.rstrip(' ' + BREAK), M, max_lines, right,
                                        english_layout=english_layout, fill_lines=fill_lines)
-        except ValueError:
-            pass
+        except ValueError as error:
+            record_overflow = 'glyph records; safe limit' in str(error)
         if best is None:
-            for c in reversed(cand):
+            cuts = list(reversed(cand))
+            if record_overflow:
+                # A capacity-only failure can otherwise strand a final word
+                # such as 'all.' on its own page. Prefer a complete sentence
+                # when that avoids a tiny remainder; other pagination is unchanged.
+                sentences = [c for c in cuts if c > start and text[start:c].rstrip(' ' + BREAK).endswith(('.', '?', '!'))
+                             and len(text[c:].split()) >= 3]
+                cuts = sentences + [c for c in cuts if c not in sentences]
+            for c in cuts:
                 if c <= start:
-                    break
+                    continue
                 try:
                     best = (c,) + pack(text[start:c].rstrip(' ' + BREAK), M, max_lines, right,
                                        english_layout=english_layout, fill_lines=fill_lines)

@@ -13,7 +13,9 @@ from script_allocator import MAX_SECTORS, allocate, verify_extents
 
 BASE = Path("build/patched_dialogueCombined1.bin")
 BASE_SHA256 = "e24e6c6d95fbcbb36ef00a8909a902930a795ac452ec0acb236e9a2e696b544d"
-METRICS = next((path for path in (Path("build/w_metrics_release2.json"),
+METRICS = next((path for path in (Path("build/w_metrics_release4.json"),
+                                Path("build/w_metrics_release3.json"),
+                                Path("build/w_metrics_release2.json"),
                                 Path("build/w_metrics_release1.json")) if path.exists()),
                Path("build/w_metrics_g4.json"))
 CLUE_LITERALS = {
@@ -209,7 +211,8 @@ def plan(rows, approved, *, allow_expansion=True, allow_pagination=True, fill_li
     return scripts, edits, errors
 
 
-def verify_disc(output, expected, *, subheaders=None, appended=(), base=BASE):
+def verify_disc(output, expected, *, subheaders=None, appended=(), base=None):
+    base = BASE if base is None else base
     subheaders = subheaders or {}
     remaining = set(expected)
     with base.open("rb") as original, output.open("rb") as patched:
@@ -328,4 +331,3 @@ def build_image(scripts, edits, name):
     with cue.open("xb") as file:
         file.write(cue_data.replace(BASE.name.encode(), output.name.encode()))
     return cue
-

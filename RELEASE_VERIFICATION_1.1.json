@@ -1,0 +1,27 @@
+{
+  "classification": "STATIC",
+  "version": "1.1",
+  "target_sha256": "e71bd14ed8b59180e00bbfc1d72da925481ef8ac4af7c3a705645f3ab2e5abb8",
+  "target_bytes": 683996880,
+  "independent_bps_replay": true,
+  "floating_ips_application_exact": true,
+  "patch_zip_integrity": true,
+  "dialogues": 6858,
+  "choices": 790,
+  "control_flow_files": 39,
+  "protected_clues_preserved": true,
+  "subtitle_cues": 238,
+  "movies_subtitled": 14,
+  "DAI1_cues": 25,
+  "original_audio_preserved": true,
+  "manual_testing": "Latest changes awaiting player testing; complete1.1 playthrough not confirmed",
+  "workbench": "Deferred to next step by user; excluded from publication",
+  "original_images_assets_emulator_bios_included": false,
+  "punctuation_passages_audited": 6858,
+  "punctuation_layouts_corrected": 8,
+  "selection_highlights_equal": [
+    48,
+    16
+  ],
+  "renderer_sha1": "9740FB553775270DD582012FE370C8F18B8EB48D"
+}

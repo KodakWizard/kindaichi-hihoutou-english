@@ -15,13 +15,10 @@ measurements, file metadata and setup deltas. It creates its local source databa
 from the user's own disc. No private source database or extracted game assets are shipped.
 The repository tools are a development reference; disc images remain local.
 
-## Matching Workbench releases
+## Version 1.1
 
-Workbench 1.0 reconstructs the exact game release from the user's original disc. Its packaged runtime can rebuild the release unchanged, or build story/graphics edits while retaining all 14 subtitled movies.
+The English-only catalogue contains v90 plus the18 recovered KINDA translations retained by the user. All source IDs and hashes remain linked. The current subtitle set has238cues, including corrected DAI1.
 
-- `tools/movie_baseline.py` validates and preserves the release's raw movie extents during a build. Other image bytes must remain unchanged by this step.
-- `tools/package_release_workbench.py` packages a version-matched baseline, tools, runtime and reviewed English SRTs, without original game assets.
-- `tools/verify_release_workbench.py` tests a fresh setup, exact release rebuild and edited-dialogue rebuild with movie preservation.
-- `subtitles/` contains the 14 reviewed English SRTs and native timing-origin notes. Editing these reference files alone does not burn new captions into the movies.
+Opening quotes attach to the following word. Dialogue advance drawing is suppressed independently of wait/input handling. Card messages and choices respect native sprite crop widths; island text uses opaque palette ink.
 
-Every game release must have a freshly built Workbench with the same version and matching release image. Keep the standard BPS game patch and optional Workbench as separate downloads. Verify both before publishing.
+The matching Workbench1.1 will be published separately after fresh setup and rebuild checks. The user requested the game patch first; no Workbench download is part of this publication.

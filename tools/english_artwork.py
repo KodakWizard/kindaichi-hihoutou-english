@@ -34,7 +34,7 @@ def label(image, box, text, *, ink=2, background=0, size=10):
     bounds = draw.textbbox((0, 0), text, font=font)
     if bounds[2] > mask.width or bounds[3] - bounds[1] > mask.height:
         raise ValueError(f"Artwork label exceeds {box}: {text}")
-    draw.text(((mask.width - bounds[2]) // 2,
+    draw.text((8 if text in ("Yes", "No") else (mask.width - bounds[2]) // 2,
                (mask.height - bounds[3] - bounds[1]) // 2),
               text, font=font, fill=1)
     image.paste(background, box)
@@ -61,7 +61,8 @@ def island_label_edits(base, records):
                                "Shrine", "Cliff", "White Torii", "Archives", "Pier",
                                "Green Torii", "Cave", "Demon Mouth")):
         y = 33 + row * 16
-        label(image, (134, y, 204, y + 14), name, ink=8, background=2, size=9)
+        # CLUT1 index8 is0000 (transparent), index10 is opaque dark0842.
+        label(image, (134, y, 204, y + 14), name, ink=10, background=2, size=9)
     return path, data, [(offset, offset + 32768, graphics.encode(image, 4))]
 
 
@@ -127,18 +128,18 @@ def card(image):
     for y, cells in {
         16: ((0, 128, "Loaded."), (128, 256, "Saved.")),
         32: ((0, 128, "Save game?"), (128, 176, "Save"), (176, 224, "Load")),
-        48: ((0, 32, "Yes"), (48, 96, "No"), (176, 192, "M"), (192, 208, "D"), (224, 240, "m")),
+        48: ((0, 48, "Yes"), (48, 96, "No"), (176, 192, "M"), (192, 208, "D"), (224, 240, "m")),
         64: ((0, 48, "Card"), (64, 112, "Card"), (176, 192, "M"),
              (208, 224, "D"), (224, 256, "Time")),
         80: ((144, 176, "Count"),),
-        96: ((0, 64, "Loading"),),
-        112: ((0, 64, "Saving"),),
+        96: ((0, 128, "Loading"),),
+        112: ((0, 128, "Saving"),),
     }.items():
         for x, right, text in cells:
             # The card screen uses the palette where index 1 is transparent.
             label(image, (x, y, right, y + 16), text, background=1, ink=14)
-    image.paste(1, (0, 128, 192, 144))
-    label(image, (112, 128, 192, 144), "Checking card", background=1, ink=14)
+    image.paste(1, (0, 128, 256, 144))
+    label(image, (112, 128, 240, 144), "Checking card", background=1, ink=14)
 
 
 def floor_labels(image, page, variant):

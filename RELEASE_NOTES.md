@@ -1,8 +1,17 @@
-# Kindaichi English — 1.0
+# Kindaichi English — 1.1
 
-Version 1.0 is ready! This brings together the English story, choices and artwork with the reviewed movie subtitles. I hope you enjoy exploring Hihou Island and piecing together its mystery.
+The latest translation revision is here, with more polish for the story, subtitles and menus. Thanks to everyone sharing screenshots and helping improve the patch.
 
-**[Download the 1.0 patch ZIP](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.0/Kindaichi_Hihoutou_English_v1.0-Patch.zip)** and apply it to your own original Japanese **SLPS-00601** BIN using [Floating IPS](https://github.com/Sir-Walrus/Flips/releases) or another BPS patcher. No Workbench or Python needed.
+## What's new
+
+- Revised English story text from the latest extended review (v90).
+- Corrected DAI1 movie subtitles, including an additional cue.
+- Fixed clipped memory-card messages, aligned Yes/No labels and matched their highlight sizes.
+- Solid, readable island-map lettering, with small placement fixes for Boathouse and Tomyo Hut.
+- Removed the unwanted space after opening quotation marks and fixed early page breaks before quoted text.
+- Removed the dialogue advance triangle. Press a button to continue as usual.
+
+This is the complete patch: all previous translation and graphics work is included. Apply it to your clean Japanese **SLPS-00601 BIN**, rather than an earlier English patch.
 
 ## What's translated?
 
@@ -10,37 +19,22 @@ Version 1.0 is ready! This brings together the English story, choices and artwor
 | --- | --- |
 | Identified story dialogue | **100%** — 6,858 passages |
 | Identified dialogue choices | **100%** — 790 choices |
-| Movie speech | **237 reviewed cues across 14 movies** |
-| Maps, case notes and main evidence documents | Translated |
+| Movie speech | **238 English subtitle cues across 14 movies** |
+| Maps and character introductions | Translated |
+| Case notes | All three days translated and revised |
+| Main evidence documents | Licence, marriage forms, pledge and timetable translated |
 | Torii verses and save/load labels | Translated |
 
-## New since 0.9 Beta
+Original Japanese voices are retained. Title artwork, credits and writing within movies remain original by choice.
 
-- English movie subtitles, with manually reviewed wording and timings.
-- Previously missed movie dialogue restored, including DAI3.
-- Consistent white subtitle lettering with a thin black outline, keeping the original Japanese voices.
+## Download and play
 
-The story translation, clue-preserving artwork and renderer improvements from 0.9 are included. Title artwork, credits and on-screen movie writing remain original by choice.
+Download **Kindaichi_Hihoutou_English_v1.1-Patch.zip**. It contains the BPS patch, matching CUE and instructions. Apply the BPS to your own original BIN with Floating IPS or another BPS patcher. No Workbench or Python needed.
 
-## Downloads
+The Workbench update will follow separately.
 
-The **Patch ZIP** includes the BPS, matching CUE, instructions and checksums. The BPS and CUE are also available individually below. Apply the patch to a clean original BIN, rather than an earlier English build.
+## How to help
 
-For editing, download the separate **[Workbench 1.0](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.0/Kindaichi-English-Workbench-v1.0.zip)**. It includes the matching release baseline and reviewed subtitle files. Story and graphics rebuilds preserve all 237 movie subtitle cues. Fresh setup and an unmodified rebuild reproduce the exact released image.
+If you spot an awkward line, clipped text or anything that blocks progress, [open an issue](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues) with a screenshot and where it happened. Please mention **1.1**. Reports from complete playthroughs and endings are especially welcome.
 
-## If you spot a problem
-
-Please [open an issue](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues) with a screenshot, where it happened and the version you're playing. Reports from complete routes, endings and original PlayStation hardware are especially welcome.
-
-The release build has been confirmed working in gameplay. All movie frames were decoded and checked, the original audio was preserved, and the standalone BPS was independently applied with Floating IPS to reproduce the verified image.
-
-Thanks for playing!
-
-<details>
-<summary>Disc checksums</summary>
-
-Original BIN: 682,458,672 bytes; SHA-1 `65f582ffe78b5fa55e45d0c163ba2e67a5b15e15`.
-
-Patched BIN: 683,994,528 bytes; SHA-256 `0b763ca624413a43c5c399a2f06ab60015a5d6a9f05b13f4f5c263a763600fdf`.
-
-</details>
+**[STATIC]** The patch has passed full script, choice, clue, graphics and movie checks, including application with Floating IPS. The latest changes still need player testing; a complete start-to-finish playthrough of 1.1 has not been confirmed.
