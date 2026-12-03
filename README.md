@@ -9,6 +9,16 @@ The story and choices are translated, along with maps, case notes, evidence docu
 
 **1.1 is here**, with the latest story revision, corrected DAI1 subtitles and fixes for menus, map labels and quotation spacing. [Read what's new](RELEASE_NOTES.md).
 
+## A look around Hihou Island
+
+| | |
+| --- | --- |
+| <a href="docs/screenshots/miyuki-exploring.png"><img src="docs/screenshots/miyuki-exploring.png" width="400" alt="Exploring with Miyuki"></a><br><em>Exploring with Miyuki</em> | <a href="docs/screenshots/opening-subtitles.png"><img src="docs/screenshots/opening-subtitles.png" width="400" alt="English movie subtitles"></a><br><em>English movie subtitles</em> |
+| <a href="docs/screenshots/manor-hallway.png"><img src="docs/screenshots/manor-hallway.png" width="400" alt="Inside Hazuki Manor"></a><br><em>Inside Hazuki Manor</em> | <a href="docs/screenshots/black-torii.png"><img src="docs/screenshots/black-torii.png" width="400" alt="The island's mysteries"></a><br><em>The island's mysteries</em> |
+| <a href="docs/screenshots/tomyo-hut.png"><img src="docs/screenshots/tomyo-hut.png" width="400" alt="Meeting Tomyo"></a><br><em>Meeting Tomyo</em> | <a href="docs/screenshots/cave-dialogue.png"><img src="docs/screenshots/cave-dialogue.png" width="400" alt="Following a lead"></a><br><em>Following a lead</em> |
+
+<sub>In-game screenshots from the November English build. Click an image to view it full size.</sub>
+
 ## What's translated?
 
 | Part of the game | Progress |

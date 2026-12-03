@@ -13,6 +13,15 @@ The latest translation revision is here, with more polish for the story, subtitl
 
 This is the complete patch: all previous translation and graphics work is included. Apply it to your clean Japanese **SLPS-00601 BIN**, rather than an earlier English patch.
 
+## A look around Hihou Island
+| | |
+| --- | --- |
+| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/miyuki-exploring.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/miyuki-exploring.png" width="400" alt="Exploring with Miyuki"></a><br><em>Exploring with Miyuki</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/opening-subtitles.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/opening-subtitles.png" width="400" alt="English movie subtitles"></a><br><em>English movie subtitles</em> |
+| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/manor-hallway.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/manor-hallway.png" width="400" alt="Inside Hazuki Manor"></a><br><em>Inside Hazuki Manor</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/black-torii.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/black-torii.png" width="400" alt="The island's mysteries"></a><br><em>The island's mysteries</em> |
+| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/tomyo-hut.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/tomyo-hut.png" width="400" alt="Meeting Tomyo"></a><br><em>Meeting Tomyo</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/cave-dialogue.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/cave-dialogue.png" width="400" alt="Following a lead"></a><br><em>Following a lead</em> |
+
+<sub>In-game screenshots from the November English build. Click an image to view it full size.</sub>
+
 ## What's translated?
 
 | Part of the game | Progress |
