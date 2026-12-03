@@ -1,6 +1,9 @@
 <h1 align="center">Kindaichi: Hihou-tou</h1>
 <p align="center">An English fan translation for PlayStation</p>
 
+*Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki*  
+**The Kindaichi Case Files: Hihō Island: The New Tragedy**
+
 **[Download 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Edit the translation](#make-it-your-own-with-the-workbench) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
 
 Explore Hihou Island, get to know its cast and piece together a PlayStation murder mystery in English.

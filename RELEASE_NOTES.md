@@ -1,5 +1,8 @@
 # Kindaichi English — 1.1
 
+*Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki*  
+**The Kindaichi Case Files: Hihō Island: The New Tragedy**
+
 I've put a lot of time into making this a mystery that reads well and still works in English. That means checking the clues and evidence against the script, keeping the details behind Kindaichi's deductions, and giving each character a distinctive voice. The dialogue has been edited and proofread repeatedly so conversations flow from one line to the next.
 
 That care extends to the maps, case notes, evidence documents and movie subtitles. Version 1.1 brings the latest revisions together in one complete patch. Thank you to everyone playing, sharing screenshots and helping make it better.
