@@ -1,4 +1,4 @@
-<h1 align="center">Kindaichi: Hihou-tou</h1>
+<h1 align="center">Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki</h1>
 <p align="center">An English fan translation for PlayStation</p>
 
 *Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki*  
