@@ -1,11 +1,15 @@
 <h1 align="center">Kindaichi: Hihou-tou</h1>
 <p align="center">An English fan translation for PlayStation</p>
 
-**[Download 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
+**[Download 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Edit the translation](#make-it-your-own-with-the-workbench) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
 
-Explore Hihou Island, investigate its murders and piece together the mystery in English.
+Explore Hihou Island, get to know its cast and piece together a PlayStation murder mystery in English.
 
-The story and choices are translated, along with maps, case notes, evidence documents and save/load screens. Movies have English subtitles and keep their original Japanese voices.
+I've spent a lot of time making sure the mystery survives the translation. Clues, evidence and deductions have been checked against the script, with care for the small details and turns of phrase that matter later. I want English-speaking players to have the information they need to follow the case and work things out for themselves.
+
+The characters have had just as much attention. I've worked to give each person a distinctive voice, keep their humour and personality, and make conversations flow naturally from one line to the next. That has meant repeated editing, proofreading and gameplay review, alongside careful revisions to the maps, case notes and evidence graphics.
+
+The patch includes the English story and choices, localised graphics and subtitled movies with the original Japanese voices. It's a project I've put a lot of care into, and I'm excited for more people to play it.
 
 **1.1 is here**, with the latest story revision, corrected DAI1 subtitles and fixes for menus, map labels and quotation spacing. [Read what's new](RELEASE_NOTES.md).
 
@@ -52,14 +56,20 @@ If you reach an ending, I'd love to hear that too!
 
 **[STATIC]** File, script and patch-application checks passed. The latest changes await player testing; complete routes, endings and original PlayStation hardware still need checking.
 
-## Working on the translation
+## Make it your own with the Workbench
 
-Download the separate [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip) to read and edit scenes, change graphics and build your own revisions. It matches the 1.1 game patch and keeps its subtitled movies when rebuilding. On first launch, browse to your own original BIN/CUE; no separate Python installation is needed.
+Prefer a different line? Want to adjust a character's voice or put your own touch on a scene? The separate [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip) lets you edit the English dialogue and choices, replace graphics and build your own patched version of the game.
 
-If you just want to play, use the game patch above. The [reviewed English subtitles](subtitles/) are also available.
+It starts with the same translation and artwork as this release. Story and graphics edits keep all 14 subtitled movies, so you can pick up the work without losing the rest of the patch.
+
+Extract the full ZIP and open **KindaichiEditor.exe**. On first launch, browse to your own original Japanese BIN/CUE. The Workbench includes its own runtime; you don't need to install Python separately.
+
+Keep a personal version or share your improvements back with the project. If you find a better way to phrase something, I'd love to see it. The [reviewed English subtitles](subtitles/) are also available.
+
+If you just want to play, the separate game patch is all you need.
 
 ## Credits
 
-Made with help from PLaMo and ChatGPT for translation drafts, tools and troubleshooting, alongside proofreading, artwork review and manual gameplay testing.
+I've used PLaMo and ChatGPT to help with translation drafts, tools and troubleshooting. The project has also involved extensive manual editing, proofreading, character voice revisions, artwork review and gameplay testing.
 
 This is an unofficial fan translation. The game and its assets belong to their respective owners. You'll need your own game; no game image, emulator or BIOS is included. Original project tools are available under the [MIT licence](LICENSE).

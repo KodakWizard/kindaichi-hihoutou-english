@@ -1,6 +1,8 @@
 # Kindaichi English — 1.1
 
-The latest translation revision is here, with more polish for the story, subtitles and menus. Thanks to everyone sharing screenshots and helping improve the patch.
+I've put a lot of time into making this a mystery that reads well and still works in English. That means checking the clues and evidence against the script, keeping the details behind Kindaichi's deductions, and giving each character a distinctive voice. The dialogue has been edited and proofread repeatedly so conversations flow from one line to the next.
+
+That care extends to the maps, case notes, evidence documents and movie subtitles. Version 1.1 brings the latest revisions together in one complete patch. Thank you to everyone playing, sharing screenshots and helping make it better.
 
 ## What's new
 
@@ -14,11 +16,12 @@ The latest translation revision is here, with more polish for the story, subtitl
 This is the complete patch: all previous translation and graphics work is included. Apply it to your clean Japanese **SLPS-00601 BIN**, rather than an earlier English patch.
 
 ## A look around Hihou Island
+
 | | |
 | --- | --- |
-| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/miyuki-exploring.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/miyuki-exploring.png" width="400" alt="Exploring with Miyuki"></a><br><em>Exploring with Miyuki</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/opening-subtitles.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/opening-subtitles.png" width="400" alt="English movie subtitles"></a><br><em>English movie subtitles</em> |
-| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/manor-hallway.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/manor-hallway.png" width="400" alt="Inside Hazuki Manor"></a><br><em>Inside Hazuki Manor</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/black-torii.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/black-torii.png" width="400" alt="The island's mysteries"></a><br><em>The island's mysteries</em> |
-| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/tomyo-hut.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/tomyo-hut.png" width="400" alt="Meeting Tomyo"></a><br><em>Meeting Tomyo</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/cave-dialogue.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/main/docs/screenshots/cave-dialogue.png" width="400" alt="Following a lead"></a><br><em>Following a lead</em> |
+| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/miyuki-exploring.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/miyuki-exploring.png" width="400" alt="Exploring with Miyuki"></a><br><em>Exploring with Miyuki</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/opening-subtitles.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/opening-subtitles.png" width="400" alt="English movie subtitles"></a><br><em>English movie subtitles</em> |
+| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/manor-hallway.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/manor-hallway.png" width="400" alt="Inside Hazuki Manor"></a><br><em>Inside Hazuki Manor</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/black-torii.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/black-torii.png" width="400" alt="The island's mysteries"></a><br><em>The island's mysteries</em> |
+| <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/tomyo-hut.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/tomyo-hut.png" width="400" alt="Meeting Tomyo"></a><br><em>Meeting Tomyo</em> | <a href="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/cave-dialogue.png"><img src="https://raw.githubusercontent.com/KodakWizard/kindaichi-hihoutou-english/a94c5ec65982228fa4218fbb3c6b970a256e0428/docs/screenshots/cave-dialogue.png" width="400" alt="Following a lead"></a><br><em>Following a lead</em> |
 
 <sub>In-game screenshots from the November English build. Click an image to view it full size.</sub>
 
@@ -40,9 +43,13 @@ Original Japanese voices are retained. Title artwork, credits and writing within
 
 Download **Kindaichi_Hihoutou_English_v1.1-Patch.zip**. It contains the BPS patch, matching CUE and instructions. Apply the BPS to your own original BIN with Floating IPS or another BPS patcher. No Workbench or Python needed.
 
-**To edit the translation:** download the separate [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip). It matches this patch, includes the current story and graphics, and preserves all 14 subtitled movies when you rebuild. First launch lets you browse to your own original BIN/CUE. No separate Python installation needed.
+## Make it your own
 
-Extract the complete ZIP into a new folder, then open KindaichiEditor.exe. Back up your existing work before moving between versions.
+The separate [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip) puts the translation in your hands. Edit dialogue and choices, adjust a character's voice, replace graphics or make your own revision, then build a patched game with your changes.
+
+It includes this release's translation and artwork, and keeps all 14 subtitled movies when rebuilding story or graphics edits. Extract the full ZIP, open **KindaichiEditor.exe** and browse to your own original Japanese BIN/CUE. No separate Python installation is needed.
+
+You can keep your version for yourself or share improvements with the project. Back up your work before upgrading between Workbench versions.
 
 ## How to help
 
