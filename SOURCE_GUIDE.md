@@ -21,4 +21,6 @@ The English-only catalogue contains v90 plus the18 recovered KINDA translations 
 
 Opening quotes attach to the following word. Dialogue advance drawing is suppressed independently of wait/input handling. Card messages and choices respect native sprite crop widths; island text uses opaque palette ink.
 
-The matching Workbench1.1 will be published separately after fresh setup and rebuild checks. The user requested the game patch first; no Workbench download is part of this publication.
+Workbench1.1 is a separate download on the same1.1 release. Fresh setup and an unchanged rebuild must reproduce the published game exactly; edited builds must preserve all14subtitled movies. The archive supplies its own runtime and reconstructs local baselines from the user's original disc.
+
+See tools/movie_baseline.py for checksum-verified movie preservation, tools/package_release_workbench.py for packaging and tools/verify_release_workbench.py for fresh packaged-runtime verification.

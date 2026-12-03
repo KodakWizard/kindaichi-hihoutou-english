@@ -44,7 +44,9 @@ If you reach an ending, I'd love to hear that too!
 
 ## Working on the translation
 
-The Workbench update for 1.1 will follow separately. The game patch is ready to use on its own. Source tools and [reviewed English subtitles](subtitles/) are available here.
+Download the separate [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip) to read and edit scenes, change graphics and build your own revisions. It matches the 1.1 game patch and keeps its subtitled movies when rebuilding. On first launch, browse to your own original BIN/CUE; no separate Python installation is needed.
+
+If you just want to play, use the game patch above. The [reviewed English subtitles](subtitles/) are also available.
 
 ## Credits
 

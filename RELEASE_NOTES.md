@@ -31,7 +31,9 @@ Original Japanese voices are retained. Title artwork, credits and writing within
 
 Download **Kindaichi_Hihoutou_English_v1.1-Patch.zip**. It contains the BPS patch, matching CUE and instructions. Apply the BPS to your own original BIN with Floating IPS or another BPS patcher. No Workbench or Python needed.
 
-The Workbench update will follow separately.
+**To edit the translation:** download the separate [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip). It matches this patch, includes the current story and graphics, and preserves all 14 subtitled movies when you rebuild. First launch lets you browse to your own original BIN/CUE. No separate Python installation needed.
+
+Extract the complete ZIP into a new folder, then open KindaichiEditor.exe. Back up your existing work before moving between versions.
 
 ## How to help
 
