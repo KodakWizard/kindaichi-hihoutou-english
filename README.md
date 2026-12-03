@@ -4,19 +4,17 @@
 *Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki*  
 **The Kindaichi Case Files: Hihō Island: The New Tragedy**
 
-**[Download 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Edit the translation](#make-it-your-own-with-the-workbench) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
+**[Download 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Edit the translation](#translation-workbench) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
 
-Explore Hihou Island, get to know its cast and piece together a PlayStation murder mystery in English.
+An English localisation of the PlayStation detective adventure, covering the story, dialogue choices, maps, case notes and evidence documents, with English-subtitled movies and the original Japanese audio.
 
-I've spent a lot of time making sure the mystery survives the translation. Clues, evidence and deductions have been checked against the script, with care for the small details and turns of phrase that matter later. I want English-speaking players to have the information they need to follow the case and work things out for themselves.
+The localisation focuses on preserving the information players need to investigate: precise clue wording, consistent evidence and the reasoning behind each deduction. Documents, maps and case notes have been reviewed alongside the dialogue to keep their details aligned.
 
-The characters have had just as much attention. I've worked to give each person a distinctive voice, keep their humour and personality, and make conversations flow naturally from one line to the next. That has meant repeated editing, proofreading and gameplay review, alongside careful revisions to the maps, case notes and evidence graphics.
+Dialogue has undergone repeated editorial review for distinctive character voices, humour and natural flow. Line wrapping, punctuation and page transitions have also been revised to fit the English text into the game's original presentation.
 
-The patch includes the English story and choices, localised graphics and subtitled movies with the original Japanese voices. It's a project I've put a lot of care into, and I'm excited for more people to play it.
+**Version 1.1** includes the latest script revision, corrected DAI1 subtitles and further interface and typography fixes. [Release notes](RELEASE_NOTES.md).
 
-**1.1 is here**, with the latest story revision, corrected DAI1 subtitles and fixes for menus, map labels and quotation spacing. [Read what's new](RELEASE_NOTES.md).
-
-## A look around Hihou Island
+## Screenshots
 
 | | |
 | --- | --- |
@@ -26,7 +24,7 @@ The patch includes the English story and choices, localised graphics and subtitl
 
 <sub>In-game screenshots from the November English build. Click an image to view it full size.</sub>
 
-## What's translated?
+## Translation coverage
 
 | Part of the game | Progress |
 | --- | --- |
@@ -41,7 +39,7 @@ The patch includes the English story and choices, localised graphics and subtitl
 
 These percentages cover the dialogue and choices identified in the script audit. Playthrough testing is still in progress. Title artwork, credits and writing within movies remain original by choice.
 
-## Getting started
+## Installation
 
 You'll need your own Japanese game, **SLPS-00601**, in BIN/CUE format.
 
@@ -51,28 +49,26 @@ You'll need your own Japanese game, **SLPS-00601**, in BIN/CUE format.
 
 The ZIP includes instructions and checksums. The patch includes subtitled movies. No Workbench or Python needed.
 
-## Help make it better
+## Feedback and testing
 
-Found an awkward line, unreadable graphic, broken choice or crash? [Open an issue](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues) with a screenshot and where you were in the game. Please mention **1.1**.
-
-If you reach an ending, I'd love to hear that too!
+Report translation issues, unclear graphics, broken choices or crashes through [GitHub Issues](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues). Include the version, scene or location, and a screenshot where possible. Reports covering complete routes and endings are particularly useful.
 
 **[STATIC]** File, script and patch-application checks passed. The latest changes await player testing; complete routes, endings and original PlayStation hardware still need checking.
 
-## Make it your own with the Workbench
+## Translation Workbench
 
-Prefer a different line? Want to adjust a character's voice or put your own touch on a scene? The separate [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip) lets you edit the English dialogue and choices, replace graphics and build your own patched version of the game.
+The optional [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip) provides an interface for editing the translation and producing custom builds. Revise English dialogue and choices, replace graphics, or develop a personal revision of the patch.
 
-It starts with the same translation and artwork as this release. Story and graphics edits keep all 14 subtitled movies, so you can pick up the work without losing the rest of the patch.
+The Workbench includes the same translation and artwork as the game release. Builds made from story or graphics edits retain all 14 subtitled movies.
 
-Extract the full ZIP and open **KindaichiEditor.exe**. On first launch, browse to your own original Japanese BIN/CUE. The Workbench includes its own runtime; you don't need to install Python separately.
+Extract the complete ZIP and launch **KindaichiEditor.exe**. Select your original Japanese BIN/CUE when prompted. The Windows runtime is included; a separate Python installation is not required.
 
-Keep a personal version or share your improvements back with the project. If you find a better way to phrase something, I'd love to see it. The [reviewed English subtitles](subtitles/) are also available.
+Personal edits can be kept locally, and proposed improvements can be shared through [GitHub Issues](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues). The [reviewed English subtitle files](subtitles/) are also available.
 
-If you just want to play, the separate game patch is all you need.
+The Workbench is a separate download. It is not required to apply the game patch or play the translation.
 
 ## Credits
 
-I've used PLaMo and ChatGPT to help with translation drafts, tools and troubleshooting. The project has also involved extensive manual editing, proofreading, character voice revisions, artwork review and gameplay testing.
+PLaMo and ChatGPT assisted with translation drafts, tool development and troubleshooting. The script and graphics have undergone extensive manual revision, proofreading and gameplay review.
 
 This is an unofficial fan translation. The game and its assets belong to their respective owners. You'll need your own game; no game image, emulator or BIOS is included. Original project tools are available under the [MIT licence](LICENSE).
