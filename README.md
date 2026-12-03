@@ -1,12 +1,12 @@
 <h1 align="center">Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki</h1>
-<p align="center">An English fan translation for PlayStation</p>
+<p align="center">A complete English fan translation for PlayStation</p>
 
 *Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki*  
 **The Kindaichi Case Files: Hihō Island: The New Tragedy**
 
 **[Download 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Edit the translation](#translation-workbench) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
 
-An English localisation of the PlayStation detective adventure, covering the story, dialogue choices, maps, case notes and evidence documents, with English-subtitled movies and the original Japanese audio.
+A complete English translation of the PlayStation detective adventure, covering the story, dialogue choices, maps, case notes and evidence documents, with English-subtitled movies and the original Japanese audio.
 
 The localisation focuses on preserving the information players need to investigate: precise clue wording, consistent evidence and the reasoning behind each deduction. Documents, maps and case notes have been reviewed alongside the dialogue to keep their details aligned.
 

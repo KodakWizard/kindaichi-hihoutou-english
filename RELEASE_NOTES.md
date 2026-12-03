@@ -3,7 +3,7 @@
 *Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki*  
 **The Kindaichi Case Files: Hihō Island: The New Tragedy**
 
-An English localisation of the PlayStation detective adventure, covering the story, dialogue choices, maps, case notes and evidence documents, with English-subtitled movies and the original Japanese audio.
+A complete English translation of the PlayStation detective adventure, covering the story, dialogue choices, maps, case notes and evidence documents, with English-subtitled movies and the original Japanese audio.
 
 The localisation focuses on preserving the information players need to investigate: precise clue wording, consistent evidence and the reasoning behind each deduction. Documents, maps and case notes have been reviewed alongside the dialogue to keep their details aligned.
 
