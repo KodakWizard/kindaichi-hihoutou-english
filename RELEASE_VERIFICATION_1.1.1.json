@@ -1,0 +1,23 @@
+{
+  "classification": "STATIC",
+  "version": "1.1.1",
+  "target_sha256": "9e70b8b7ac0b8a5c0688275160ab8af46a9e4926bbcaa0a7fe9771eb67c54572",
+  "target_bytes": 683999232,
+  "independent_bps_replay": true,
+  "floating_ips_application_exact": true,
+  "patch_zip_integrity": true,
+  "dialogues": 6858,
+  "choices": 790,
+  "control_flow_files": 39,
+  "protected_clues_preserved": true,
+  "whole_word_choices_checked": 790,
+  "maximum_choice_bytes": 108,
+  "maximum_menu_records": 164,
+  "maximum_menu_height_upper_bound": 165,
+  "subtitle_cues": 238,
+  "movies_subtitled": 14,
+  "original_audio_and_other_graphics_preserved": true,
+  "choice_wording_and_branches_preserved": true,
+  "manual_testing": "Updated menu layout requires player regression; complete1.1.1 playthrough not confirmed",
+  "original_images_assets_emulator_bios_included": false
+}

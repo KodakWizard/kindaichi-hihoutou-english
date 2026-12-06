@@ -1,4 +1,4 @@
-# Kindaichi English — 1.1
+# Kindaichi English — 1.1.1
 
 *Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki*  
 **The Kindaichi Case Files: Hihō Island: The New Tragedy**
@@ -9,18 +9,15 @@ The localisation focuses on preserving the information players need to investiga
 
 Dialogue has undergone repeated editorial review for distinctive character voices, humour and natural flow. Line wrapping, punctuation and page transitions have also been revised to fit the English text into the game's original presentation.
 
-Version 1.1 combines the latest script review with revised subtitles and interface fixes.
+Version 1.1.1 corrects word wrapping in dialogue choices while preserving their wording and game logic.
 
 ## What's new
 
-- Revised English story text from the latest extended review (v90).
-- Corrected DAI1 movie subtitles, including an additional cue.
-- Fixed clipped memory-card messages, aligned Yes/No labels and matched their highlight sizes.
-- Solid, readable island-map lettering, with small placement fixes for Boathouse and Tomyo Hut.
-- Removed the unwanted space after opening quotation marks and fixed early page breaks before quoted text.
-- Removed the dialogue advance triangle. Press a button to continue as usual.
+- Choice text now wraps at word boundaries, keeping clue wording intact.
+- All 790 choices checked for whole-word layout, string length and menu capacity.
+- Matching Workbench 1.1.1 includes the fix and retains all 14 subtitled movies when rebuilding story or graphics edits.
 
-This is the complete patch: all previous translation and graphics work is included. Apply it to your clean Japanese **SLPS-00601 BIN**, rather than an earlier English patch.
+This is the complete patch, including the v90 script, approved graphics, previous interface fixes and 238 reviewed subtitle cues. Apply it to your clean Japanese **SLPS-00601 BIN**; an earlier English patch is not required.
 
 ## Screenshots
 
@@ -48,11 +45,11 @@ Original Japanese voices are retained. Title artwork, credits and writing within
 
 ## Installation
 
-Download **Kindaichi_Hihoutou_English_v1.1-Patch.zip**. It contains the BPS patch, matching CUE and instructions. Apply the BPS to your own original BIN with Floating IPS or another BPS patcher. No Workbench or Python needed.
+Download **Kindaichi_Hihoutou_English_v1.1.1-Patch.zip**. It contains the BPS patch, matching CUE and instructions. Apply the BPS to your own original BIN with Floating IPS or another BPS patcher. No Workbench or Python needed.
 
 ## Translation Workbench
 
-The optional [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip) allows players and contributors to revise dialogue and choices, replace graphics and build their own version of the translation.
+The optional [Windows Workbench 1.1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1.1/Kindaichi-English-Workbench-v1.1.1.zip) allows players and contributors to revise dialogue and choices, replace graphics and build their own version of the translation.
 
 It includes the release's translation and artwork, and preserves all 14 subtitled movies when rebuilding story or graphics edits. Extract the complete ZIP, launch **KindaichiEditor.exe** and select your original Japanese BIN/CUE. The runtime is included; no separate Python installation is required.
 
@@ -62,4 +59,4 @@ Personal revisions and contributions are welcome. Back up existing work before u
 
 Report translation issues, display problems or progression bugs through [GitHub Issues](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues). Include the version, location and a screenshot where possible. Full-route and ending reports help assess coverage beyond the existing checks.
 
-**[STATIC]** The patch has passed full script, choice, clue, graphics and movie checks, including application with Floating IPS. The latest changes still need player testing; a complete start-to-finish playthrough of 1.1 has not been confirmed.
+**[STATIC]** Full script, choice, clue, graphics and movie checks passed, along with patch application using Floating IPS. The updated menu layout still needs player regression testing; a complete start-to-finish playthrough of 1.1.1 has not been confirmed.

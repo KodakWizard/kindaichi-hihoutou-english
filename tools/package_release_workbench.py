@@ -42,7 +42,7 @@ def main():
     index={e['id']:e['en'] for e in archive['entries'] if e.get('kind') in ('dialogue','choice') and e.get('insertable')}
     assert len(index)==7648
     (project/'build/editor_english.json').write_text(json.dumps(index,ensure_ascii=False),encoding='utf-8')
-    for name in ['w_metrics_g4.json','w_metrics_release1.json','w_metrics_release2.json','w_metrics_release3.json','w_metrics_release4.json']:shutil.copyfile(Path('build')/name,project/'build'/name)
+    for name in ['w_metrics_g4.json','w_metrics_release1.json','w_metrics_release2.json','w_metrics_release3.json','w_metrics_release4.json','w_metrics_release5.json']:shutil.copyfile(Path('build')/name,project/'build'/name)
     shutil.copyfile('extract/filelist.json',project/'extract/filelist.json')
     for name in ['speakers.json','combined1.pyz']:shutil.copyfile(shell/'Project/setup'/name,project/'setup'/name)
     clean=Path('Kindaichi Shounen no Jikenbo - Hihou-tou Arata naru Sangeki (Japan).cue')

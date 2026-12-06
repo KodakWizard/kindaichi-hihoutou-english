@@ -1,0 +1,13 @@
+{
+  "version": "1.1.1",
+  "fresh_setup_exact": true,
+  "unmodified_rebuild_sha256": "9e70b8b7ac0b8a5c0688275160ab8af46a9e4926bbcaa0a7fe9771eb67c54572",
+  "edited_dialogue_applied": true,
+  "all_release_movies_preserved_after_edit": true,
+  "subtitle_cues": 238,
+  "movies": 14,
+  "english_entries": 7648,
+  "texture_catalogue": 280,
+  "navigation_png": true,
+  "packaged_runtime": true
+}

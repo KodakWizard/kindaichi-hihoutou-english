@@ -4,7 +4,7 @@
 *Kindaichi Shōnen no Jikenbo: Hihōtō Arata Naru Sangeki*  
 **The Kindaichi Case Files: Hihō Island: The New Tragedy**
 
-**[Download 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Edit the translation](#translation-workbench) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
+**[Download 1.1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1.1/Kindaichi_Hihoutou_English_v1.1.1-Patch.zip)** · [How to install](PATCHING_GUIDE.md) · [Edit the translation](#translation-workbench) · [Share feedback](https://github.com/KodakWizard/kindaichi-hihoutou-english/issues)
 
 A complete English translation of the PlayStation detective adventure, covering the story, dialogue choices, maps, case notes and evidence documents, with English-subtitled movies and the original Japanese audio.
 
@@ -12,7 +12,7 @@ The localisation focuses on preserving the information players need to investiga
 
 Dialogue has undergone repeated editorial review for distinctive character voices, humour and natural flow. Line wrapping, punctuation and page transitions have also been revised to fit the English text into the game's original presentation.
 
-**Version 1.1** includes the latest script revision, corrected DAI1 subtitles and further interface and typography fixes. [Release notes](RELEASE_NOTES.md).
+**Version 1.1.1** fixes choice text breaking across words. It includes the complete translation, all existing graphics and interface fixes, and 238 movie subtitle cues. [Release notes](RELEASE_NOTES.md).
 
 ## Screenshots
 
@@ -43,7 +43,7 @@ These percentages cover the dialogue and choices identified in the script audit.
 
 You'll need your own Japanese game, **SLPS-00601**, in BIN/CUE format.
 
-1. Download and extract the [1.1 patch ZIP](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi_Hihoutou_English_v1.1-Patch.zip).
+1. Download and extract the [1.1.1 patch ZIP](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1.1/Kindaichi_Hihoutou_English_v1.1.1-Patch.zip).
 2. Apply the BPS to your clean original BIN using [Floating IPS](https://github.com/Sir-Walrus/Flips/releases).
 3. Keep the patched BIN beside the included CUE, then open the CUE to play.
 
@@ -57,7 +57,7 @@ Report translation issues, unclear graphics, broken choices or crashes through [
 
 ## Translation Workbench
 
-The optional [Windows Workbench 1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1/Kindaichi-English-Workbench-v1.1.zip) provides an interface for editing the translation and producing custom builds. Revise English dialogue and choices, replace graphics, or develop a personal revision of the patch.
+The optional [Windows Workbench 1.1.1](https://github.com/KodakWizard/kindaichi-hihoutou-english/releases/download/v1.1.1/Kindaichi-English-Workbench-v1.1.1.zip) provides an interface for editing the translation and producing custom builds. Revise English dialogue and choices, replace graphics, or develop a personal revision of the patch.
 
 The Workbench includes the same translation and artwork as the game release. Builds made from story or graphics edits retain all 14 subtitled movies.
 

@@ -15,12 +15,14 @@ measurements, file metadata and setup deltas. It creates its local source databa
 from the user's own disc. No private source database or extracted game assets are shipped.
 The repository tools are a development reference; disc images remain local.
 
-## Version 1.1
+## Version 1.1.1
 
 The English-only catalogue contains v90 plus the18 recovered KINDA translations retained by the user. All source IDs and hashes remain linked. The current subtitle set has238cues, including corrected DAI1.
 
 Opening quotes attach to the following word. Dialogue advance drawing is suppressed independently of wait/input handling. Card messages and choices respect native sprite crop widths; island text uses opaque palette ink.
 
-Workbench1.1 is a separate download on the same1.1 release. Fresh setup and an unchanged rebuild must reproduce the published game exactly; edited builds must preserve all14subtitled movies. The archive supplies its own runtime and reconstructs local baselines from the user's original disc.
+Workbench1.1.1 is a separate download on the same1.1 release. Fresh setup and an unchanged rebuild must reproduce the published game exactly; edited builds must preserve all14subtitled movies. The archive supplies its own runtime and reconstructs local baselines from the user's original disc.
 
 See tools/movie_baseline.py for checksum-verified movie preservation, tools/package_release_workbench.py for packaging and tools/verify_release_workbench.py for fresh packaged-runtime verification.
+
+Choice layout in1.1.1 uses measured whole-word wrapping and invisible spacing. Blankglyphs are omitted from the finite menu sprite pool; string and menu capacities are checked. Earlier metric profiles keep their original encoding. See choice_layout.py and test_choice_word_wrap.py.
